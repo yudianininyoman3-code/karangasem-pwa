@@ -1,0 +1,26 @@
+   {
+     "name": "Karangasem Payment",
+     "short_name": "KR PAYMENT",
+     "description": "Aplikasi untuk membeli produk pascabayar dan pulsa",
+     "start_url": "https://karangasempay.blogspot.com/?m=1",
+     "scope": "https://karangasempay.blogspot.com/",
+     "display": "standalone",
+     "orientation": "portrait",
+     "background_color": "#ffffff",
+     "theme_color": "#1354c3",
+     "icons": [
+       {
+         "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikuooqYWFKtG_fsYBwX2R_jiyQg4wIM2m24qg-zfD0T76Zgf0-ZMvzzHMpVoNNjtbq3BV69kRg80v96h6qheV0NQuf-jRSzT7BbPa5PNfwMxWgPi3O1rYOiTSs605xbzIFWRwd-rwxsxAVzBfdRyLRHR31refN9DpxMeH09DLD5pMAYRJBdFmEV2I1Zzk/s192/1796509813099-500kb.png",
+         "sizes": "192x192",
+         "type": "image/png",
+         "purpose": "any"
+       },
+       {
+         "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikuooqYWFKtG_fsYBwX2R_jiyQg4wIM2m24qg-zfD0T76Zgf0-ZMvzzHMpVoNNjtbq3BV69kRg80v96h6qheV0NQuf-jRSzT7BbPa5PNfwMxWgPi3O1rYOiTSs605xbzIFWRwd-rwxsxAVzBfdRyLRHR31refN9DpxMeH09DLD5pMAYRJBdFmEV2I1Zzk/s512/1796509813099-500kb.png",
+         "sizes": "512x512",
+         "type": "image/png",
+         "purpose": "any maskable"
+       }
+     ]
+   }
+   
